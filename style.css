@@ -1,0 +1,267 @@
+/* =========================
+   MAIN BACKGROUND
+========================= */
+
+.stApp {
+background: rgb(38, 42, 64);
+
+
+    color: white;
+
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+/* =========================
+   PAGE CONTAINER
+========================= */
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    padding-left: 7rem;
+    padding-right: 7rem;
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+h1 {
+    text-align: center;
+
+    font-size: 62px;
+
+    font-weight: 800;
+
+    color: white;
+
+    margin-bottom: 8px;
+}
+
+
+/* Gradient word */
+.gradient-text {
+
+    background: linear-gradient(
+        to right,
+        #ff4d8d,
+        #a855f7
+    );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+    font-weight: 800;
+}
+
+
+/* =========================
+   SUBTITLE
+========================= */
+
+.subtitle {
+
+    text-align: center;
+
+    color: #cbd5e1;
+
+    font-size: 24px;
+
+    margin-bottom: 50px;
+}
+
+
+/* =========================
+   MAIN CARD
+========================= */
+
+.main-card {
+
+    background: rgba(255,255,255,0.04);
+
+    backdrop-filter: blur(14px);
+
+    border-radius: 28px;
+
+    padding: 40px;
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    box-shadow: 0px 8px 30px rgba(0,0,0,0.4);
+
+    margin-bottom: 35px;
+}
+
+
+/* =========================
+   SLIDER LABELS
+========================= */
+
+label {
+
+    color: white !important;
+
+    font-size: 22px !important;
+
+    font-weight: 600 !important;
+}
+
+
+/* =========================
+   SLIDER VALUE
+========================= */
+
+.stSlider span {
+
+    color: #ff5c8a !important;
+
+    font-weight: bold !important;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.stButton > button {
+
+    width: 100%;
+
+    background: linear-gradient(
+        to right,
+        #ff4d8d,
+        #ff6b4a
+    );
+
+    color: white;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    border: none;
+
+    border-radius: 18px;
+
+    padding: 16px;
+
+    margin-top: 20px;
+
+    transition: 0.3s ease;
+
+    box-shadow: 0px 4px 18px rgba(255, 77, 141, 0.3);
+}
+
+
+/* Hover effect */
+.stButton > button:hover {
+
+    transform: scale(1.02);
+
+    background: linear-gradient(
+        to right,
+        #ff6b4a,
+        #ff4d8d
+    );
+}
+
+
+/* =========================
+   RESULT CARD
+========================= */
+
+.result-box {
+
+    background: rgba(255,255,255,0.05);
+
+    backdrop-filter: blur(15px);
+
+    border-radius: 24px;
+
+    padding: 30px;
+
+    margin-top: 35px;
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.35);
+
+    text-align: center;
+}
+
+
+/* Productivity score */
+.score {
+
+    font-size: 60px;
+
+    font-weight: bold;
+
+    color: #22c55e;
+
+    margin-top: 10px;
+}
+
+
+/* Productivity text */
+.score-label {
+
+    color: #cbd5e1;
+
+    font-size: 24px;
+}
+
+
+/* =========================
+   MESSAGE BOX
+========================= */
+
+.info-box {
+
+    background: rgba(255,255,255,0.04);
+
+    backdrop-filter: blur(12px);
+
+    border-radius: 18px;
+
+    padding: 20px;
+
+    margin-top: 20px;
+
+    text-align: center;
+
+    color: white;
+
+    font-size: 24px;
+
+    font-weight: 600;
+
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+
+/* =========================
+   FOOTER QUOTE
+========================= */
+
+.footer-box {
+
+    background: rgba(255,255,255,0.03);
+
+    border-radius: 16px;
+
+    padding: 18px;
+
+    margin-top: 35px;
+
+    text-align: center;
+
+    color: #cbd5e1;
+
+    font-size: 20px;
+
+    border: 1px solid rgba(255,255,255,0.06);
+}
