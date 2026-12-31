@@ -30,12 +30,6 @@ df['productivity_score'] = (
     df['mental_fatigue_score'] * 3
 )
 
-# ---------------- FEATURES ----------------
-'''X = df[['daily_screen_time_hours',
-        'sleep_duration_hours',
-        'caffeine_intake_cups',
-        'physical_activity_minutes'
-        ]]'''
 
 # ---------------- FEATURES ----------------
 X = df[['age',
@@ -134,20 +128,7 @@ st.markdown("</div>", unsafe_allow_html=True)
 # ---------------- PREDICTION ----------------
 if predict:
 
-    '''input_data = [[
-        screen_time,
-        sleep_duration,
-        caffeine,
-        physical_activity
-    ]]'''
 
-    '''input_data = [[age,
-                        screen_time,
-                        sleep_duration,
-                        stress_level,
-                        caffeine,
-                        physical_activity]]'''
-    
     input_data = pd.DataFrame([[
     age,
     screen_time,
